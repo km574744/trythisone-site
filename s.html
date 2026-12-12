@@ -622,10 +622,20 @@ html[data-look="light"] .look .moon { display: block; }
         for (const d of a.drawn) { d.classList.add("kept"); d.style.opacity = hidden ? 0 : ""; }
       }
     };
+    // Closing folds everything under a folder, however deep, as the app does;
+    // opening brings out only its own members, so a folder inside stays shut.
     const toggleHolder = (hid) => {
       const members = kept[hid] || [];
       const closing = members.some((m) => !tucked.has(m.id));
-      for (const m of members) closing ? tucked.add(m.id) : tucked.delete(m.id);
+      if (!closing) { for (const m of members) tucked.delete(m.id); showHolders(); return; }
+      const seen = new Set([hid]);
+      const fold = (id) => {
+        for (const m of kept[id] || []) {
+          tucked.add(m.id);
+          if (!seen.has(m.id)) { seen.add(m.id); fold(m.id); }
+        }
+      };
+      fold(hid);
       showHolders();
     };
     showHolders();
