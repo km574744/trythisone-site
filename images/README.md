@@ -6,11 +6,14 @@ page draws them, so they stay sharp on a phone.
 
 | File            | Where it shows                     |
 |-----------------|------------------------------------|
-| `wall.jpg`      | the hero, a full brain dump wall   |
-| `mind-dump.jpg` | Brain Dump — memos landing one by one |
-| `projects.jpg`  | Projects — the drawer open         |
-| `tasks.jpg`     | Tasks — lists and quick notes      |
-| `reflect.jpg`   | Reflect — the end of a Mind Dump   |
+| `wall.jpg`      | the hero, the Weekend away example wall |
+| `mind-dump.jpg` | Your wall, light, To do and Ideas columns |
+| `projects.jpg`  | Projects, the list open beside the wall |
+| `tasks.jpg`     | Tasks open over the wall           |
+| `ideas.jpg`     | Ideas, the Worry Jar               |
+
+Dec 12: all five replaced from `design/app-store-1.3.0/raw/` in the app repo
+(the 1.3.0 captures), after the old interface was removed on Nov 13.
 
 The content on them is made up for the screenshots. To replace one, drop a new
 file in at the same name; the frames keep the phone's shape, so any iPhone

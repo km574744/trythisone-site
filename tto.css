@@ -274,11 +274,9 @@ h1 {
 /* ===========================================================================
    The App Store badge
    ---------------------------------------------------------------------------
-   PLACEHOLDER. Apple requires its own badge artwork, which can't be redrawn by
-   hand — when the app is approved, download the official badge from
-   https://developer.apple.com/app-store/marketing/guidelines/ and replace the
-   whole <a class="badge"> element in index.html with it, pointing at the real
-   App Store link.
+   Apple's own badge artwork, served by Apple (it can't be redrawn by hand),
+   linking to the live listing. .badge--apple keeps the hover lift and drops
+   the glass box the old placeholder wore.
    =========================================================================== */
 
 .badge {
@@ -296,6 +294,16 @@ h1 {
   box-shadow: 0 12px 26px rgba(0, 0, 0, .58);
 }
 .badge:active { transform: translateY(0); }
+
+.badge--apple {
+  padding: 0;
+  border-radius: 10px;
+}
+.badge--apple img {
+  display: block;
+  width: 150px;
+  height: auto;
+}
 
 .badge__glyph {
   width: 26px;
